@@ -18,7 +18,7 @@
 **Frontend:** React  
 **Messaging:** Kafka, RabbitMQ  
 **Data:** PostgreSQL, MySQL, Redis, Elasticsearch  
-**Infra / DevOps:** Docker, Terraform
+**Infra / DevOps:** Docker, Terraform  
 **Observability:** Grafana, Prometheus  
 
 ## 🎓 Education
