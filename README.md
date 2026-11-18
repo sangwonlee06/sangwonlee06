@@ -9,7 +9,7 @@
 ---
 
 ## 🚀 About
-- Junior software engineer based in the Bay Area, CA (originally from Korea)
+- Junior software engineer based in the Bay Area, CA
 - I build backend services and production tooling with a focus on reliability, performance, and clean architecture
 
 ## 🧰 Tech Stack
@@ -23,7 +23,6 @@
 
 ## 🎓 Education
 - B.S. Computer Science & Mathematics — University of Wisconsin–Madison (Class of 2024)  
-- M.S. Electrical & Computer Engineering — Johns Hopkins University (starting Fall 2026)
 
 ## 📚 Currently Learning
 - Embedded systems (firmware fundamentals, microcontrollers, RTOS basics)
